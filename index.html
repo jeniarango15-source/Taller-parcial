@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Examen - Mis tareas pendientes</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+
+    <link rel="stylesheet" href="css/main.css">
+    <script>
+        console.log("Tarea"); 
+    </script>
+</head>
+
+<body>
+
+    <h2>Examen - Mis tareas pendientes</h2>
+    <button id="tareas-emergente">Agregar tarea</button>
+    <br><br><br>
+    <h2>Pendientes(<span id="pendientes-count">0</span>)</h2>
+    <div id="pendientes-container">
+        <p class="tarea-item" data-prioridad="alta">Comprar pan - Prioridad: Alta</p>
+        <p class="tarea-item" data-prioridad="baja">Lavar la ropa - Prioridad: Baja</p>
+        <p class="tarea-item" data-prioridad="media">Hola - Prioridad: Media</p>
+    </div>
+
+
+    <h2>Realizadas(<span id="realizadas-count">0</span>)</h2>
+    <div id="realizadas-container"></div>
+
+    <!-- junto con el JavaScript, crea el cursor amarillo personalizado.-->
+    <div class="custom-cursor"></div>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

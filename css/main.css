@@ -1,0 +1,96 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    /*color para la pantalla completa*/
+    background-color: #f0f0f0;
+    /*Estoy usando el cursor de flecha */
+    cursor: default;
+}
+
+/* Estilo del botón "Agregar tarea" */
+#tareas-emergente {
+    background-color: rgb(248, 245, 245);
+    color: black;
+    padding: 10px 15px;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    position: absolute;
+    top: 90px;
+    left: 20px;
+
+    transition: background-color 0.3s ease;
+}
+
+/* solo lo uso si deseo que el boton agregar resalte cuando
+el cursor esta allí */
+/* He dejado el hover original por si lo quieres descomentar
+#tareas-emergente:hover {
+    background-color: #ffeb3b;
+    border-color: #ffc107;
+}
+*/
+
+
+/* ESTILO PARA LAS TAREAS PENDIENTES Y REALIZADAS */
+.tarea-item {
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    display: block;
+    /* Se usa el mismo margin para todos los recuadros */
+    /* 5px arriba y 5px abajo, 0 a los lados para alinear a la izquierda */
+    margin: 5px 0;
+    /*ESTAS PROPIEDADES GARANTIZAN EL MISMO TAMAÑO  */
+    width: 90%;
+    max-width: 500px;
+
+    transition: background-color 0.3s;
+}
+
+/*esta linea me sirve por si deseo que tenga color el recuadro de las tareas cuando estoy sobre ella
+.tarea-item:hover {
+    background-color: #e9ecef;
+}
+
+
+/* ESTILO PARA TAREAS REALIZADAS */
+p.realizada {
+    /* Es crucial usar !important aquí para asegurar que el color verde y el borde 
+       no sean sobrescritos por el estilo base de .tarea-item */
+    text-decoration: line-through;
+    background-color: rgb(105, 211, 105);
+    color: black;
+    cursor: pointer;
+    border: 1px solid #c3e6cb;
+
+}
+
+/* Estilo para la sección de realizadas */
+#realizadas-container {
+    min-height: 20px;
+    padding: 0;
+    margin: 0;
+    width: auto;
+}
+
+/* Estilo para el cursor personalizado  */
+.custom-cursor {
+    /*es esencial porque asegura que el círculo amarillo 
+    /*uso position:fixed; para que el cursor se mueva en toda la pantalla cuando mueva la flecha*/
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    /*se usa para redondear las esquinas de un elemento.*/
+    border-radius: 50%;
+    /*si quiero poner el cursor en triangilo
+   Recorta el cuadrado en un TRIÁNGULO / PUNTA DE FLECHA 
+    clip-path: polygon(0% 0%, 100% 50%, 0% 100%) */
+    background-color: yellow;
+}
